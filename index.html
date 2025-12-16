@@ -1,0 +1,338 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Learning Materials Link</title>
+    <link rel="stylesheet" href="StyleSheet1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+
+        <aside class="sidebar">
+            <!-- Added mobile header with hamburger menu -->
+            <div class="sidebar-top">
+                <div class="logo">
+                    <h1>Laguna Elementary School</h1>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <!-- Desktop logo (hidden on mobile) -->
+            <div class="logo desktop-logo">
+                <h1>Laguna Elementary School</h1>
+            </div>
+
+            <nav class="nav-menu" id="navMenu">
+                <button class="nav-item active" data-section="modules">
+
+                    <span>Modules</span>
+                </button>
+                <button class="nav-item" data-section="worksheets">
+
+                    <span>Worksheets</span>
+                </button>
+                <button class="nav-item" data-section="visual-aids">
+
+                    <span>Visual Aids</span>
+                </button>
+                <button class="nav-item" data-section="videos">
+
+                    <span>Videos & Tutorials</span>
+                </button>
+                <button class="nav-item" data-section="reading">
+
+                    <span>Reading Materials</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer" id="sidebarFooter">
+                <button class="logout-btn">
+
+                    Logout
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-left">
+                    <h2 id="section-title">Modules</h2>
+                </div>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <div class="avatar"></div>
+                        <div class="user-info">
+                            <!-- CHANGE: Made name and role dynamic -->
+                            <p class="user-name" id="displayName">Student</p>
+                            <p class="user-role" id="displayGrade">Grade</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content">
+
+                <!-- MODULES SECTION -->
+                <section id="modules" class="section active">
+                    <div class="section-header">
+                        <h3>Modules</h3>
+                        <p>Start learning journey with modules</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>English</h4>
+                            <p>You can now access to the Modules of English 1st to 4th Quarter</p>
+                            <div class="card-footer">
+                                <span class="progress"> completed</span>
+                                <!-- Added Google Drive link for Module 1 -->
+                                <a href="https://drive.google.com/drive/folders/17x2pMkbK2f8Ib9nKvokAg4n9gByhs4mN" target="_blank" class="btn btn-primary">Open</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>Science</h4>
+                            <p>You can now access to the Modules of Science 1st to 4th Quarter</p>
+                            <div class="card-footer">
+                                <span class="progress"> completed</span>
+                                <!-- Added Google Drive link for Module 2 -->
+                                <a href="https://drive.google.com/drive/folders/119Xm1a9y7KZQMspYGXtT9Sw9vCl_P1hL" target="_blank" class="btn btn-primary">Open</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>Math</h4>
+                            <p>You can now access to the Modules of Math 1st to 4th Quarter</p>
+                            <div class="card-footer">
+                                <span class="progress"> completed</span>
+                                <!-- Added Google Drive link for Module 3 -->
+                                <a href="https://drive.google.com/drive/folders/1OAUuFel49PyhZahQGKrUumhjOYTkHztq" target="_blank" class="btn btn-primary">Open</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h4>TLE</h4>
+                            <p>You can now access to the Modules of TLE 1st to 4th Quarter</p>
+                            <div class="card-footer">
+                                <span class="progress">0/0 completed</span>
+                                <!-- Added Google Drive link for Module 4 -->
+                                <a href="https://drive.google.com/drive/folders/1T4ac4lAWJrvpaT1bo36IgrKGn6K5Vajn" target="_blank" class="btn btn-primary">Open</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <!-- WORKSHEETS SECTION -->
+                <section id="worksheets" class="section">
+                    <div class="section-header">
+                        <h3>Worksheets</h3>
+                        <p>Kindly answer the following worksheets</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>Farm Nouns</h4>
+                            <p>Kindly answer this</p>
+                            <div class="card-footer">
+                                <span class="progress">PDF</span>
+                                <!-- Added PDF download link for Worksheet 1 -->
+                                <a href="https://blobs.vusercontent.net/blob/farm-nouns-AmPg3CJspGQoR9nvY13Nw1msVbPyps.pdf" target="_blank" download class="btn btn-primary">Download</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>The Bird</h4>
+                            <p>Kindly answer this</p>
+                            <div class="card-footer">
+                                <span class="progress">PDF</span>
+                                <!-- Added PDF download link for Worksheet 2 -->
+                                <a href="https://blobs.vusercontent.net/blob/k-the-bird_TWEET-kAKHej04kZR58GUhZu8A2KtFdt6IKC.pdf" target="_blank" download class="btn btn-primary">Download</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>Apple Sum Game</h4>
+                            <p>Kindly answer this</p>
+                            <div class="card-footer">
+                                <span class="progress">PDF</span>
+                                <!-- Added PDF download link for Worksheet 3 -->
+                                <a href="https://blobs.vusercontent.net/blob/sum-game-apple-d50CsfAD9nl4YKloQTUqZOYEynRnDt.pdf" target="_blank" download class="btn btn-primary">Download</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📄</div>
+                            <h4>Vertebrate</h4>
+                            <p>Kindly answer this</p>
+                            <div class="card-footer">
+                                <span class="progress">PDF</span>
+                                <!-- Added PDF download link for Worksheet 4 -->
+                                <a href="https://blobs.vusercontent.net/blob/vertebrate-paste_WMMTD-5qACDVNCMcfrFRyj6tejMHv4OthPie.pdf" target="_blank" download class="btn btn-primary">Download</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- VISUAL AIDS SECTION -->
+                <section id="visual-aids" class="section">
+                    <div class="section-header">
+                        <h3>Visual Aids</h3>
+                        <p>Learn visuals</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Visual Element</h4>
+                            <p>Kindly read</p>
+                            <div class="card-footer">
+                                <span class="progress">Uncomplete</span>
+                                <!-- Added Wayground link for Visual Aid 1 -->
+                                <a href="https://wayground.com/admin/quiz/61519c3fde8ca9001edf1db9/visual-elements" target="_blank" class="btn btn-primary">View</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Visual Literacy</h4>
+                            <p>Kindly read</p>
+                            <div class="card-footer">
+                                <span class="progress">Uncomplete</span>
+                                <!-- Added Wayground link for Visual Aid 2 -->
+                                <a href="https://wayground.com/admin/quiz/6424dcfbfa06b6001dc0bf7a/visual-literacy" target="_blank" class="btn btn-primary">View</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Visual Element 2</h4>
+                            <p>Kindly read</p>
+                            <div class="card-footer">
+                                <span class="progress">Uncomplete</span>
+                                <!-- Added Wayground link for Visual Aid 3 -->
+                                <a href="https://wayground.com/admin/quiz/67a05691d38c4d2f2a66f257/visual-elements" target="_blank" class="btn btn-primary">View</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎨</div>
+                            <h4>Visual Literacy Concept</h4>
+                            <p>Kindly read</p>
+                            <div class="card-footer">
+                                <span class="progress">Uncomplete</span>
+                                <!-- Added Wayground link for Visual Aid 4 -->
+                                <a href="https://wayground.com/admin/quiz/68114304b52d5020bb3fa511/understanding-visual-literacy-concepts" target="_blank" class="btn btn-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- VIDEOS SECTION -->
+                <section id="videos" class="section">
+                    <div class="section-header">
+                        <h3>Videos & Tutorials</h3>
+                        <p>Watch video lessons here</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Wellness Dance</h4>
+                            <p>Watch and train at home, for flag ceremony</p>
+                            <div class="card-footer">
+                                <span class="progress">3:06</span>
+                                <!-- Added YouTube link for Tutorial 1 -->
+                                <a href="https://youtu.be/LxLk7LtuFKo" target="_blank" class="btn btn-primary">Watch</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Math</h4>
+                            <p>Kindly watch this math lesson for better understanding</p>
+                            <div class="card-footer">
+                                <span class="progress">1:26:51</span>
+                                <!-- Added YouTube link for Tutorial 2 -->
+                                <a href="https://youtu.be/ianDkiCdRGM" target="_blank" class="btn btn-primary">Watch</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Science</h4>
+                            <p>Kindly watch this science lesson for better understanding</p>
+                            <div class="card-footer">
+                                <span class="progress">16:46</span>
+                                <!-- Added YouTube link for Tutorial 3 -->
+                                <a href="https://youtu.be/jnBCCj8OEnw" target="_blank" class="btn btn-primary">Watch</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">🎥</div>
+                            <h4>Filipino</h4>
+                            <p>Panoorin ng mabuti para maunawaan ang aralin</p>
+                            <div class="card-footer">
+                                <span class="progress">29:01</span>
+                                <!-- Added YouTube link for Tutorial 4 -->
+                                <a href="https://youtu.be/huSsqoZkXRw" target="_blank" class="btn btn-primary">Watch</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <!-- READING MATERIALS SECTION -->
+                <section id="reading" class="section">
+                    <div class="section-header">
+                        <h3>Reading Materials</h3>
+                        <p>Essential reading resources</p>
+                    </div>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>Pagsasanay sa Pagbasa</h4>
+                            <p>Basahin ng mabuti</p>
+                            <div class="card-footer">
+                                <span class="progress">23 pages</span>
+                                <!-- Added Google Drive link for Reading 1 -->
+                                <a href="https://drive.google.com/file/d/1MieI4fc0WZtn8SanyZiPuld89PWNAMsN/view" target="_blank" class="btn btn-primary">Read</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>Abakadang Filipino</h4>
+                            <p>Basahin ng mabuti</p>
+                            <div class="card-footer">
+                                <span class="progress">20 pages</span>
+                                <!-- Added Google Drive link for Reading 2 -->
+                                <a href="https://drive.google.com/file/d/1IeV2PavtTBArQsMvk0gPQLdLmWx2nBcx/view" target="_blank" class="btn btn-primary">Read</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>My reading log</h4>
+                            <p>Kindly read everything</p>
+                            <div class="card-footer">
+                                <span class="progress">18 pages</span>
+                                <!-- Added Google Drive link for Reading 3 -->
+                                <a href="https://drive.google.com/file/d/1GkjceN9nJAc0mBj9t8vf07JsjXE9f-s5/view" target="_blank" class="btn btn-primary">Read</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h4>PHIL-IRI</h4>
+                            <p>Kindly read everything</p>
+                            <div class="card-footer">
+                                <span class="progress">25 pages</span>
+                                <!-- Added Google Drive link for Reading 4 -->
+                                <a href="https://drive.google.com/file/d/19_iWiKeObRs_yWdqPktY3oKpT8YD86tq/view" target="_blank" class="btn btn-primary">Read</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="Script1.js"></script>
+</body>
+</html>
